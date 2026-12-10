@@ -42,20 +42,20 @@
     {
       "id": "orca-excel-auditor",
       "name": "orca-excel-auditor",
-      "sprint": "Sprint 2 · 移植中",
-      "status": "next",
+      "sprint": "Sprint 2 · 已上线",
+      "status": "live",
       "roles": "飞书机器人 + 云服沙盒",
-      "summary": "脏表清洗与对账审计流：先体检合并单元格/小计/重复行再算账，Master Check 失败强制退出码 1 阻断输出。",
-      "repo": "https://github.com/tomyiyi/orca-portable-kit"
+      "summary": "脏表清洗与对账审计流：内置 verify_numbers.py，先体检合并单元格/小计/重复行再算账，Master Check 失败强制退出码 1 阻断输出。",
+      "repo": "https://github.com/tomyiyi/orca-portable-kit/tree/main/skills/orca-excel-auditor"
     },
     {
       "id": "orca-research-publisher",
       "name": "orca-research-publisher",
-      "sprint": "Sprint 2 · 移植中",
-      "status": "next",
+      "sprint": "Sprint 2 · 已上线",
+      "status": "live",
       "roles": "Codex + OpenCode + Obsidian",
       "summary": "机构级研报编译管线：万物转 Markdown + 零 CDN 暖纸 HTML + 内联 SVG 图表 + 自动归档 Obsidian 知识库。",
-      "repo": "https://github.com/tomyiyi/orca-portable-kit"
+      "repo": "https://github.com/tomyiyi/orca-portable-kit/tree/main/skills/orca-research-publisher"
     },
     {
       "id": "orca-chrome-bridge",
