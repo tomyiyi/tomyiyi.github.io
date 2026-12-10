@@ -60,20 +60,20 @@
     {
       "id": "orca-chrome-bridge",
       "name": "orca-chrome-bridge",
-      "sprint": "Sprint 3 · 规划",
-      "status": "next",
-      "roles": "Orca 隔离浏览器 + 飞书接管",
-      "summary": "登录态自动化与人工接管桥：常规操作隔离 Profile 自动跑，遇到登录/验证码自动通知人工接管并无缝续跑。",
-      "repo": "https://github.com/tomyiyi/orca-portable-kit"
+      "sprint": "Sprint 3 · 已上线",
+      "status": "live",
+      "roles": "Orca 隔离浏览器 + 人工接管",
+      "summary": "登录态自动化与人工接管桥：常规操作隔离 Profile 自动跑，遇到登录/验证码自动通知人工接管并无缝续跑，收尾清标签。",
+      "repo": "https://github.com/tomyiyi/orca-portable-kit/tree/main/skills/orca-chrome-bridge"
     },
     {
       "id": "orca-design-studio",
       "name": "orca-design-studio",
-      "sprint": "Sprint 3 · 规划",
-      "status": "next",
-      "roles": "Codex + Playwright 自检",
-      "summary": "多方向视觉原型工坊：新建界面强制先给 3 套差异化方向草案，并冻结暖纸 brand-spec.md 保证跨页一致。",
-      "repo": "https://github.com/tomyiyi/orca-portable-kit"
+      "sprint": "Sprint 3 · 已上线",
+      "status": "live",
+      "roles": "Codex + 暖纸规范",
+      "summary": "多方向视觉原型工坊：新建界面强制先给 3 套差异化方向草案，并冻结暖纸 brand-spec.md 与 2.8% 品牌色纪律。",
+      "repo": "https://github.com/tomyiyi/orca-portable-kit/tree/main/skills/orca-design-studio"
     }
   ],
   "projects": [
