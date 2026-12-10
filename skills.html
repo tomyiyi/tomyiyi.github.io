@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>开源 Skill 货架 — tomyiyi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav"><div class="nav-in">
+  <a class="brand" href="index.html">tomyiyi<span>AI Fleet &amp; Skills</span></a>
+  <nav class="menu">
+    <a href="index.html">首页</a>
+    <a href="skills.html" class="active">Skill 货架</a>
+    <a href="projects.html">代表作</a>
+    <a href="playbook.html">复刻手册</a>
+    <a href="https://github.com/tomyiyi" target="_blank" rel="noopener">GitHub ↗</a>
+  </nav>
+</div></header>
+
+<main>
+  <div class="kick">Agent Skills Shelf</div>
+  <h1>开源 Skill 货架。</h1>
+  <p class="lead">围绕 Orca 多机器人协同（Codex / OpenCode / 云端飞书 / 7×24 云服）沉淀的标准化 Skill。一条命令即可同步到你的新 Mac 或 Ubuntu 服务器。</p>
+
+  <section>
+    <div class="sh"><div><div class="kick">One-Line Install</div><h2>一键安装整套套件</h2></div></div>
+    <pre>git clone https://github.com/tomyiyi/orca-portable-kit.git &amp;&amp; cd orca-portable-kit
+./scripts/bootstrap.sh --dry-run   # 先预检，不改系统文件
+./scripts/bootstrap.sh             # 正式软链 + 0-Token 静态门禁体检</pre>
+  </section>
+
+  <section>
+    <div class="sh"><div><div class="kick">Catalog</div><h2>全部 Skill 清单（JSON 数据驱动）</h2></div><p class="sub">按 Sprint 1 → 3 持续上架</p></div>
+    <div class="grid-2" id="allSkills"></div>
+  </section>
+</main>
+
+<footer>
+  <span>tomyiyi · Agent Skills Shelf</span>
+  <span><a href="index.html">← 返回首页</a> · <a href="playbook.html">复刻手册</a></span>
+</footer>
+<script>
+fetch('data/catalog.json').then(r=>r.json()).then(d=>{
+  document.getElementById('allSkills').innerHTML=d.skills.map(s=>`<div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><span class="tag">${s.sprint}</span><span class="pill ${s.status==='live'?'':'next'}">${s.status==='live'?'LIVE':'ROADMAP'}</span></div><h3><code>${s.name}</code></h3><p>${s.summary}</p><div class="ft"><span>${s.roles}</span><a href="${s.repo}" target="_blank" rel="noopener">查看目录 ↗</a></div></div>`).join('');
+});
+</script>
+</body>
+</html>

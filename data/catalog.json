@@ -1,0 +1,123 @@
+{
+  "brand": "Tom · tomyiyi",
+  "tagline": "M5 关机，舰队照跑。",
+  "github": "https://github.com/tomyiyi",
+  "skills": [
+    {
+      "id": "fleet-5-loop-hq",
+      "name": "fleet-5-loop-hq",
+      "sprint": "Sprint 1 · 已上线",
+      "status": "live",
+      "roles": "Orca / Codex / OpenCode / 云端飞书",
+      "summary": "7×24 舰队五步闭环飞轮总控 SOP：全网采集 → 隔离浏览器人工收口 → 主线推进 → 复盘回访 → 自愈排障，内置防裸覆盖备份铁律。",
+      "repo": "https://github.com/tomyiyi/orca-portable-kit/tree/main/skills/fleet-5-loop-hq"
+    },
+    {
+      "id": "orca-skill-registry",
+      "name": "orca-skill-registry",
+      "sprint": "Sprint 1 · 已上线",
+      "status": "live",
+      "roles": "多节点同步 / 换机复刻",
+      "summary": "单一真相源 Skill 注册表：用 bootstrap.sh 一键软链到本地与 Ubuntu 云服，覆盖前自动备份到 _backups/，杜绝漂移。",
+      "repo": "https://github.com/tomyiyi/orca-portable-kit/tree/main/skills/orca-skill-registry"
+    },
+    {
+      "id": "orca-darwin-gate",
+      "name": "orca-darwin-gate",
+      "sprint": "Sprint 1 · 已上线",
+      "status": "live",
+      "roles": "0-Token 静态质量门禁",
+      "summary": "零外部依赖 Python 静态体检器：推送或上线前自动拦截明文密钥泄露、SKILL.md Frontmatter 缺失、脚本语法错与残缺 HTML。",
+      "repo": "https://github.com/tomyiyi/orca-portable-kit/tree/main/skills/orca-darwin-gate"
+    },
+    {
+      "id": "no-dead-end",
+      "name": "no-dead-end",
+      "sprint": "独立开源 · 已上线",
+      "status": "live",
+      "roles": "全 Agent 通用",
+      "summary": "把「这个我做不了」的零出口拒答，机械化转化为 7 阶可执行恢复路径（本地 Skill → 多源检索 → 浏览器交接 → CLI 替代）。",
+      "repo": "https://github.com/tomyiyi/no-dead-end"
+    },
+    {
+      "id": "orca-excel-auditor",
+      "name": "orca-excel-auditor",
+      "sprint": "Sprint 2 · 移植中",
+      "status": "next",
+      "roles": "飞书机器人 + 云服沙盒",
+      "summary": "脏表清洗与对账审计流：先体检合并单元格/小计/重复行再算账，Master Check 失败强制退出码 1 阻断输出。",
+      "repo": "https://github.com/tomyiyi/orca-portable-kit"
+    },
+    {
+      "id": "orca-research-publisher",
+      "name": "orca-research-publisher",
+      "sprint": "Sprint 2 · 移植中",
+      "status": "next",
+      "roles": "Codex + OpenCode + Obsidian",
+      "summary": "机构级研报编译管线：万物转 Markdown + 零 CDN 暖纸 HTML + 内联 SVG 图表 + 自动归档 Obsidian 知识库。",
+      "repo": "https://github.com/tomyiyi/orca-portable-kit"
+    },
+    {
+      "id": "orca-chrome-bridge",
+      "name": "orca-chrome-bridge",
+      "sprint": "Sprint 3 · 规划",
+      "status": "next",
+      "roles": "Orca 隔离浏览器 + 飞书接管",
+      "summary": "登录态自动化与人工接管桥：常规操作隔离 Profile 自动跑，遇到登录/验证码自动通知人工接管并无缝续跑。",
+      "repo": "https://github.com/tomyiyi/orca-portable-kit"
+    },
+    {
+      "id": "orca-design-studio",
+      "name": "orca-design-studio",
+      "sprint": "Sprint 3 · 规划",
+      "status": "next",
+      "roles": "Codex + Playwright 自检",
+      "summary": "多方向视觉原型工坊：新建界面强制先给 3 套差异化方向草案，并冻结暖纸 brand-spec.md 保证跨页一致。",
+      "repo": "https://github.com/tomyiyi/orca-portable-kit"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Orca Portable Kit",
+      "tag": "开源工作台套件",
+      "summary": "把 Orca 多机器人 Skill、0-Token 静态质量门禁、暖纸设计规范与 5 分钟一键复刻脚本打包成可移植仓库，换机换云服零重配。",
+      "stack": "Shell · Python · Agent Skills",
+      "url": "https://github.com/tomyiyi/orca-portable-kit"
+    },
+    {
+      "name": "AGY Switch",
+      "tag": "macOS 原生工具",
+      "summary": "macOS 原生 SwiftUI 多账号池管理与 AGY ↔ Gemini App 本地双向桥接器，支持多专题并发派单与自动收菜落盘。",
+      "stack": "SwiftUI · Python · MCP",
+      "url": "https://github.com/tomyiyi/agy-switch"
+    },
+    {
+      "name": "OpsProof · Atlassian Forge",
+      "tag": "Codegeist 2026 参赛作品",
+      "summary": "面向 Jira Cloud 的证据链事故排障与策略门控 Forge 应用，已部署双环境并通过 Runs on Atlassian 资格校验。",
+      "stack": "Atlassian Forge · React · Node.js",
+      "url": "https://github.com/tomyiyi"
+    },
+    {
+      "name": "OpenCreator Workflow Studio",
+      "tag": "AI 视频创作工程",
+      "summary": "2K AI 视频自动化导演工作流，集成视觉参考库、分镜质检、多平台算力池调度与成片复审门禁。",
+      "stack": "Python · FFmpeg · Multi-Agent",
+      "url": "https://github.com/tomyiyi/opencreator-workflow-studio"
+    },
+    {
+      "name": "PPT Studio & Awesome PowerPoint",
+      "tag": "演示文稿总导演",
+      "summary": "多引擎原生可编辑 PPTX 制作流水线，覆盖风格选片台、版式路由与视觉质检闭环。",
+      "stack": "Python · PPTX · Design Systems",
+      "url": "https://github.com/tomyiyi/ppt-studio"
+    },
+    {
+      "name": "Visual Reference Library",
+      "tag": "视觉参考库 CLI",
+      "summary": "结构化视觉、动效与运镜参考索引及查询 CLI，为前端设计与视频分镜提供可复用灵感库。",
+      "stack": "CLI · JSON · Design Index",
+      "url": "https://github.com/tomyiyi/visual-reference-library"
+    }
+  ]
+}

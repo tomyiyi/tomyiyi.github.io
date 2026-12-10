@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>5 分钟复刻 7×24 Orca 舰队手册 — tomyiyi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav"><div class="nav-in">
+  <a class="brand" href="index.html">tomyiyi<span>AI Fleet &amp; Skills</span></a>
+  <nav class="menu">
+    <a href="index.html">首页</a>
+    <a href="skills.html">Skill 货架</a>
+    <a href="projects.html">代表作</a>
+    <a href="playbook.html" class="active">复刻手册</a>
+    <a href="https://github.com/tomyiyi" target="_blank" rel="noopener">GitHub ↗</a>
+  </nav>
+</div></header>
+
+<main>
+  <div class="kick">Playbook · v1.0</div>
+  <h1>5 分钟复刻 7×24 Orca 舰队。</h1>
+  <p class="lead">当你换了一台新 Mac，或新开了一台低配 Ubuntu 云服务器，照着下面 4 步就能把整套 Orca Skill、质量门禁与多节点协同重新立起来。</p>
+
+  <section>
+    <div class="chapter">
+      <h3>第 1 章 · 拉取便携套件并执行 0-Token 静态门禁</h3>
+      <p>所有通用 Skill 统一收敛在 <code>orca-portable-kit</code> 单一真相源仓库，零密钥硬编码。</p>
+      <pre>git clone https://github.com/tomyiyi/orca-portable-kit.git
+cd orca-portable-kit
+python3 scripts/darwin_gate.py .</pre>
+    </div>
+    <div class="chapter">
+      <h3>第 2 章 · 一键软链到全部本地客户端 &amp; 云端节点</h3>
+      <p><code>bootstrap.sh</code> 自动把 <code>skills/*</code> 软链到 <code>~/.agents/skills/</code> 与 <code>~/.config/opencode/skills/</code>；若目标位置已有旧目录，会自动移入 <code>_backups/</code> 留痕。</p>
+      <pre>./scripts/bootstrap.sh
+# 需要同步到云端 Ubuntu 节点时：
+./scripts/bootstrap.sh --sync-host tencent-hermes</pre>
+    </div>
+    <div class="chapter">
+      <h3>第 3 章 · 四层云端舰队分工（M5 关机照跑）</h3>
+      <p>控制层（Orca + 飞书机器人）→ 调度层（n8n + Codex 自动切号）→ 算力层（10×T4 Colab 按需唤醒）→ 情报层（AIHOT 早报 + 国内外雷达每 2 小时灌流）。</p>
+    </div>
+    <div class="chapter">
+      <h3>第 4 章 · 生产环境三条防事故铁律</h3>
+      <p>① 重要页面与配置改版前必须比对线上时间戳并在 <code>backups/</code> 留版本备份，严禁裸覆盖；② 任何密钥只存本机 <code>chmod 600</code> 的 <code>.env</code>；③ 单会话满 1 个里程碑或 ≤20 轮必须写 <code>STATUS.md</code> 交接，防止上下文爆炸。</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>tomyiyi · 7×24 Orca Fleet Playbook</span>
+  <span><a href="index.html">← 返回首页</a> · <a href="https://github.com/tomyiyi/orca-portable-kit" target="_blank" rel="noopener">orca-portable-kit ↗</a></span>
+</footer>
+</body>
+</html>

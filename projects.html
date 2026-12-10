@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>代表作与开源项目 — tomyiyi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav"><div class="nav-in">
+  <a class="brand" href="index.html">tomyiyi<span>AI Fleet &amp; Skills</span></a>
+  <nav class="menu">
+    <a href="index.html">首页</a>
+    <a href="skills.html">Skill 货架</a>
+    <a href="projects.html" class="active">代表作</a>
+    <a href="playbook.html">复刻手册</a>
+    <a href="https://github.com/tomyiyi" target="_blank" rel="noopener">GitHub ↗</a>
+  </nav>
+</div></header>
+
+<main>
+  <div class="kick">Selected Works</div>
+  <h1>代表作与开源工程。</h1>
+  <p class="lead">每一个项目都来自真实痛点：多账号桥接、7×24 云端自治舰队、Atlassian Forge 云端应用、AI 视频与演示文稿工业化流水线。</p>
+
+  <section>
+    <div class="grid-2" id="allProjects"></div>
+  </section>
+</main>
+
+<footer>
+  <span>tomyiyi · Selected Works</span>
+  <span><a href="index.html">← 返回首页</a> · <a href="skills.html">Skill 货架</a></span>
+</footer>
+<script>
+fetch('data/catalog.json').then(r=>r.json()).then(d=>{
+  document.getElementById('allProjects').innerHTML=d.projects.map(p=>`<div class="card"><div class="tag">${p.tag}</div><h3>${p.name}</h3><p>${p.summary}</p><div class="ft"><span class="num">${p.stack}</span><a href="${p.url}" target="_blank" rel="noopener">进入仓库 ↗</a></div></div>`).join('');
+});
+</script>
+</body>
+</html>
