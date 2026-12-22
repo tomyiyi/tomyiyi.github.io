@@ -69,5 +69,7 @@ fetch('data/catalog.json').then(r=>r.json()).then(d=>{
   document.getElementById('projPreview').innerHTML=d.projects.slice(0,3).map(p=>`<div class="card"><div class="tag">${p.tag}</div><h3>${p.name}</h3><p>${p.summary}</p><div class="ft"><span class="num">${p.stack}</span><a href="${p.url}" target="_blank" rel="noopener">GitHub ↗</a></div></div>`).join('');
 });
 </script>
+
+  <section style="margin:24px auto;max-width:860px;padding:14px 18px;border:1.5px solid #C3451C;background:#F7E8E2;color:#1F1E1A;font-size:14px;line-height:1.6;"><strong>Mira 多 Agent 工作台新手指南：</strong>没邀请码只能领 $5，填码 <code>3DBEVRV5</code> 多拿 $10（合计 $15，注册 7 天内可补填）→ <a href="/mira-guide.html" style="color:#C3451C;font-weight:700;">查看 3 分钟拿满指南</a></section>
 </body>
 </html>
