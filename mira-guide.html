@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mira 3 分钟上手 &amp; 2 倍用量省额度指南</title>
+<style>
+  :root {
+    --paper: #FFFDF7;
+    --panel: #F3F2E9;
+    --ink: #1F1E1A;
+    --muted: #66635A;
+    --accent: #C3451C;
+    --accent-soft: #F7E8E2;
+    --line: #DFDCD0;
+    --ok: #2D6A4F;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 40px 24px 64px;
+  }
+  .kicker {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 3px 10px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+    font-weight: 600;
+  }
+  h1 {
+    margin: 0 0 12px;
+    font-size: 32px;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+  }
+  .lead {
+    margin: 0 0 28px;
+    color: var(--muted);
+    font-size: 16px;
+  }
+  .cta-box {
+    background: var(--panel);
+    border: 1.5px solid var(--ink);
+    padding: 22px 24px;
+    margin: 24px 0 36px;
+  }
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    margin-top: 14px;
+  }
+  .btn {
+    display: inline-block;
+    text-decoration: none;
+    cursor: pointer;
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: #fff;
+    padding: 11px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 4px;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-ghost {
+    background: var(--paper);
+    color: var(--ink);
+    border: 1px solid var(--ink);
+  }
+  .code-pill {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: var(--paper);
+    border: 1px dashed var(--accent);
+    color: var(--accent);
+    padding: 9px 14px;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+  }
+  .copied {
+    font-size: 13px;
+    color: var(--ok);
+    font-weight: 600;
+    display: none;
+  }
+  h2 {
+    font-size: 20px;
+    margin: 36px 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 1.5px solid var(--ink);
+  }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    padding: 16px 18px;
+  }
+  .card .num {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: 0.06em;
+    margin-bottom: 4px;
+  }
+  .card h3 {
+    margin: 0 0 6px;
+    font-size: 16px;
+  }
+  .card p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 8px;
+    font-size: 14px;
+    background: var(--paper);
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--line);
+  }
+  th {
+    background: var(--panel);
+    font-weight: 700;
+    border-top: 1px solid var(--ink);
+    border-bottom: 1px solid var(--ink);
+  }
+  .badge {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 3px;
+  }
+  .note {
+    font-size: 12.5px;
+    color: var(--muted);
+    margin-top: 8px;
+  }
+  ol.steps {
+    padding-left: 20px;
+    margin: 12px 0;
+  }
+  ol.steps li {
+    margin-bottom: 10px;
+  }
+  .footer {
+    margin-top: 44px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="kicker">实测推荐 · 开发者省额度工具</div>
+    <h1>同样的预算，Claude / GPT 用量最高翻 2–10 倍<br/>顺便把闲置电脑变成 8-Bot 工作台</h1>
+    <p class="lead">
+      如果你平时已经在用 Claude Code、Codex、Cursor 或 OpenCode，Mira（原 Mirasim）可以直接沿用你现有的配置和仓库，支持多 Agent 并行、手机远程盯进度，并且按官方计费页实测倍率显著更省。
+    </p>
+
+    <div class="cta-box">
+      <strong style="font-size:16px;">走邀请链接注册，解锁新人体验额度：</strong>
+      <div class="cta-row">
+        <a class="btn" href="https://mira.pro/r/a-3dbevrv5" target="_blank" rel="noopener noreferrer">立即打开 Mira 注册 ↗</a>
+        <span class="code-pill" id="inv-code">3DBEVRV5</span>
+        <button class="btn btn-ghost" type="button" onclick="copyCode()">复制邀请码</button>
+        <span class="copied" id="copied-tip">✓ 已复制</span>
+      </div>
+      <div class="note">直达链接：<code>https://mira.pro/r/a-3dbevrv5</code>（邀请码与链接绑定同一主账号，按官方规则累计新人任务完成后生效）</div>
+    </div>
+
+    <h2>一、实测最香的 4 个理由</h2>
+    <div class="grid-2">
+      <div class="card">
+        <div class="num">01 / 省额度</div>
+        <h3>\$10 抵更多 Token</h3>
+        <p>按量付费不自动续费，额度 6 个月有效；Claude Opus/Sonnet 5.5 为 2 倍用量，部分限时模型高达 10 倍。</p>
+      </div>
+      <div class="card">
+        <div class="num">02 / 多开并行</div>
+        <h3>一个查报错，一个看改动</h3>
+        <p>Claude Code、Codex、OpenCode 同屏并排，谁在等你回复一眼看到，不再切来切去丢上下文。</p>
+      </div>
+      <div class="card">
+        <div class="num">03 / 零迁移成本</div>
+        <h3>老工具配置直接带进 Mira</h3>
+        <p>支持直接导入 CC Switch、Magpie、Cursor 规则与本机现有会话/worktree，打开就能接着干活。</p>
+      </div>
+      <div class="card">
+        <div class="num">04 / 手机远程</div>
+        <h3>出门也能盯住后台任务</h3>
+        <p>电脑保持在线、手机连上 Mira，地铁上就能查看构建进度、回复确认或给 Bot 留任务。</p>
+      </div>
+    </div>
+
+    <h2>二、\$10 额度实测用量对比（源自 mira.pro/zh/pricing，2026-12 实读）</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>模型</th>
+          <th>用量倍数</th>
+          <th>Cursor · OpenCode</th>
+          <th>Mira</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Claude Fable 5.2</td>
+          <td><span class="badge">1.4×</span></td>
+          <td>1,200 万</td>
+          <td><strong>1,800 万</strong></td>
+        </tr>
+        <tr>
+          <td>Claude Opus 5.5</td>
+          <td><span class="badge">2×</span></td>
+          <td>2,000 万</td>
+          <td><strong>4,000 万</strong></td>
+        </tr>
+        <tr>
+          <td>Gemini 4 Neon（限时）</td>
+          <td><span class="badge">2×</span></td>
+          <td>2,800 万</td>
+          <td><strong>5,700 万</strong></td>
+        </tr>
+        <tr>
+          <td>Claude Sonnet 5.5</td>
+          <td><span class="badge">2×</span></td>
+          <td>4,000 万</td>
+          <td><strong>8,000 万</strong></td>
+        </tr>
+        <tr>
+          <td>GPT-6.2 Astra（限时）</td>
+          <td><span class="badge">10×</span></td>
+          <td>1,000 万</td>
+          <td><strong>1 亿</strong></td>
+        </tr>
+        <tr>
+          <td>Claude Haiku 5.5</td>
+          <td><span class="badge">2×</span></td>
+          <td>1.2 亿</td>
+          <td><strong>2.3 亿</strong></td>
+        </tr>
+        <tr>
+          <td>GPT-6.2 Sol（限时）</td>
+          <td><span class="badge">10×</span></td>
+          <td>4,000 万</td>
+          <td><strong>4 亿</strong></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="note">注：\$1 = 1 额度，所有模型通用；具体限时活动截止时间与最新倍率请以 Mira 官网价格页为准。</div>
+
+    <h2>三、3 分钟上手路径</h2>
+    <ol class="steps">
+      <li><strong>注册并下载客户端</strong>：点击上方链接 <a href="https://mira.pro/r/a-3dbevrv5" target="_blank" rel="noopener noreferrer">mira.pro/r/a-3dbevrv5</a> 完成注册（确认邀请码 <code>3DBEVRV5</code>），下载 macOS / Windows / Linux 桌面端。</li>
+      <li><strong>自带 Key 或用体验额度</strong>：免费版自带 API Key 不另收费；想省钱直跑多模型，可直接用按量额度包。</li>
+      <li><strong>一键导入旧工作区</strong>：把你本机已有的 Claude Code / Codex / Cursor 会话导进来，或者给闲置旧电脑挂上 2–3 个助手做日常巡检与单测。</li>
+    </ol>
+
+    <h2>四、真实在跑的个人用法参考（已脱敏）</h2>
+    <p>
+      我自己拿一台闲置黑苹果搭了 <strong>8-Bot 分工舰队</strong>：日常免费/本地模型负责巡检与日志蒸馏，重要重构与黑客松核心代码交给高能力模型；同时写了零依赖开源状态板插件 <a href="https://github.com/tomyiyi/fleet-status-board" target="_blank" rel="noopener noreferrer">tomyiyi/fleet-status-board</a>，把每天需要人工决策的告警压缩到极少数几条。
+    </p>
+
+    <div class="footer">
+      整理与实测：Tom（@tomyiyi） · 专属邀请链接：<a href="https://mira.pro/r/a-3dbevrv5" target="_blank" rel="noopener noreferrer">https://mira.pro/r/a-3dbevrv5</a> · 邀请码：<code>3DBEVRV5</code><br/>
+      说明：本页仅整理公开官网价格与个人使用经验，不包含任何私有地址、账号凭据或夸大收益承诺。
+    </div>
+  </div>
+  <script>
+    function copyCode() {
+      const code = document.getElementById('inv-code').innerText.trim();
+      navigator.clipboard.writeText(code).then(() => {
+        const tip = document.getElementById('copied-tip');
+        tip.style.display = 'inline';
+        setTimeout(() => { tip.style.display = 'none'; }, 2200);
+      });
+    }
+  </script>
+</body>
+</html>
