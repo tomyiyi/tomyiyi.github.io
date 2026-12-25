@@ -4,6 +4,33 @@
   "github": "https://github.com/tomyiyi",
   "skills": [
     {
+      "id": "warm-paper-report",
+      "name": "warm-paper-report",
+      "sprint": "免费引流 · SkillHub / QwenPaw",
+      "status": "ready",
+      "roles": "暖纸说明书 / 单文件 HTML 报告",
+      "summary": "把长文、周报、竞品对比或方案总结一键编译为零外链依赖、高可读暖纸感单文件 HTML 报告（#FFFDF7 / #C3451C），离线双击即开，支持打印与移动端。",
+      "repo": "https://skillhub.cn/skills"
+    },
+    {
+      "id": "lit-repro-auditor",
+      "name": "lit-repro-auditor",
+      "sprint": "SkillPay 商业版 · ¥1.99/次",
+      "status": "ready",
+      "roles": "科研学术 / 论文复现排雷 / QwenPaw 参赛",
+      "summary": "输入 2–8 篇同主题论文（PDF/文本/仓库），自动输出统一口径对比矩阵、五维复现风险审计、未披露项防幻觉留白清单与算力约束下的最小验证路线图。",
+      "repo": "https://skillhub.cn/skills"
+    },
+    {
+      "id": "catering-site-selector",
+      "name": "catering-site-selector",
+      "sprint": "SkillPay 商业版 · ¥9.9/次",
+      "status": "ready",
+      "roles": "餐饮选址 / 回本测算 / QwenPaw 参赛",
+      "summary": "餐饮新店选址与单店 UE 量化决策工具：五维选址打分、日均保本单量、悲观/基准/乐观三档回本敏感性测算，显式标注缺失假设，绝不瞎编客流数据。",
+      "repo": "https://skillhub.cn/skills"
+    },
+    {
       "id": "fleet-5-loop-hq",
       "name": "fleet-5-loop-hq",
       "sprint": "Sprint 1 · 已上线",
